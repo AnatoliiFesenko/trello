@@ -1,0 +1,13 @@
+{
+  "name": "SIMPLE TEST",
+  "details": "No images test",
+  "icon": {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  },
+  "capabilities": ["card-buttons", "authorization-status"],
+  "connectors": {
+    "trello": {
+      "client.js": "./client.js"
+    }
+  }
+}
